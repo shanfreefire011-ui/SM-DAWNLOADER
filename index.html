@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06111f">
+  <title>SM DAWNLOADER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">SM</span><span>SM <b>DAWNLOADER</b></span></a>
+    <span class="status"><i></i> ONLINE</span>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span></span> VIDEO LINK TOOL</div>
+      <h1>DOWNLOAD YOUR<br><em>FAVOURITE VIDEOS</em></h1>
+      <p class="subtitle">Paste a video link below to check the source and continue.</p>
+
+      <div class="download-panel">
+        <label for="videoLink">PASTE VIDEO LINK</label>
+        <div class="input-row">
+          <input id="videoLink" type="url" placeholder="Paste TikTok or Pinterest link here..." autocomplete="url">
+          <button id="pasteBtn" class="paste-btn" type="button">PASTE</button>
+        </div>
+        <div class="platforms"><span class="platform-dot tiktok"></span> TikTok <span class="separator">•</span><span class="platform-dot pinterest"></span> Pinterest</div>
+        <button id="checkBtn" class="primary-btn" type="button">CHECK LINK <span>↗</span></button>
+        <p id="message" class="message" role="status" aria-live="polite">Use videos you own or have permission to download.</p>
+      </div>
+      <div class="features">
+        <div><span class="feature-icon">✦</span><b>HD-READY DESIGN</b><small>Quality depends on source</small></div>
+        <div><span class="feature-icon">⌁</span><b>MOBILE FRIENDLY</b><small>Works on phone & desktop</small></div>
+        <div><span class="feature-icon">◎</span><b>SAFE LINK CHECK</b><small>Opens the original source</small></div>
+      </div>
+    </section>
+    <footer>© 2026 SM DAWNLOADER <span>•</span> USE CONTENT RESPONSIBLY</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
